@@ -1,0 +1,72 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+export const translations = {
+  en: {
+    welcome: "Find your dream job across India",
+    search_placeholder: "Search for job titles or companies...",
+    all_jobs: "All Jobs",
+    apply_now: "Apply Now",
+    location: "Location",
+    salary: "Salary",
+    experience: "Experience",
+    home: "Home",
+    applies: "Applies",
+    saved: "Saved",
+    profile: "Profile",
+    admin: "Admin",
+    sign_out: "Sign Out",
+    job_details: "Job Details",
+    about_company: "About Company",
+    requirements: "Requirements",
+    contact_us: "Contact Us",
+    login_google: "Continue with Google",
+    login_mobile: "Mobile OTP Login",
+  },
+  ta: {
+    welcome: "இந்தியா முழுவதும் உங்கள் கனவு வேலையைக் கண்டறியவும்",
+    search_placeholder: "வேலை தலைப்புகள் அல்லது நிறுவனங்களைத் தேடுங்கள்...",
+    all_jobs: "அனைத்து வேலைகள்",
+    apply_now: "இப்போது விண்ணப்பிக்கவும்",
+    location: "இடம்",
+    salary: "சம்பளம்",
+    experience: "அனுபவம்",
+    home: "முகப்பு",
+    applies: "விண்ணப்பங்கள்",
+    saved: "சேமிக்கப்பட்டவை",
+    profile: "சுயவிவரம்",
+    admin: "நிர்வாகி",
+    sign_out: "வெளியேறு",
+    job_details: "வேலை விவரங்கள்",
+    about_company: "நிறுவனம் பற்றி",
+    requirements: "தேவைகள்",
+    contact_us: "எங்களைத் தொடர்பு கொள்ளவும்",
+    login_google: "Google மூலம் தொடரவும்",
+    login_mobile: "மொபைல் OTP மூலம் உள்நுழைக",
+  },
+  hi: {
+    welcome: "भारत भर में अपने सपनों की नौकरी खोजें",
+    search_placeholder: "नौकरी शीर्षक या कंपनियों की खोज करें...",
+    all_jobs: "सभी नौकरियां",
+    apply_now: "अभी आवेदन करें",
+    location: "स्थान",
+    salary: "वेतन",
+    experience: "अनुभव",
+    home: "होम",
+    applies: "आवेदन",
+    saved: "सहेजे गए",
+    profile: "प्रोफ़ाइल",
+    admin: "एडमिन",
+    sign_out: "साइन आउट",
+    job_details: "नौकरी विवरण",
+    about_company: "कंपनी के बारे में",
+    requirements: "आवश्यकताएं",
+    contact_us: "संपर्क करें",
+    login_google: "गूगल के साथ जारी रखें",
+    login_mobile: "मोबाइल ओटीपी लॉगिन",
+  }
+};
+
+export type Language = 'en' | 'ta' | 'hi';

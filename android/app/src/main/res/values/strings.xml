@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NEVER_ENDS</string>
+    <string name="title_activity_main">NEVER_ENDS</string>
+    <string name="package_name">com.neverends.app</string>
+    <string name="custom_url_scheme">com.neverends.app</string>
+</resources>

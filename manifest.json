@@ -1,0 +1,20 @@
+{
+  "background_color": "#df629a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "NEVERENDS",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "NEVERENDS",
+  "start_url": "/",
+  "theme_color": "#e36a7b",
+  "icons": [
+    {
+      "src": "https://aistudio.google.com/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "32x32"
+    }
+  ],
+  "id": "DEENA",
+  "description": "This apps provide all the user an job at a low cost of service charge"
+}
